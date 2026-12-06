@@ -1,0 +1,16 @@
+[
+    {
+        "source": "crowd.mp4",
+        "coordinates": {
+            "latitude": 18.5304,
+            "longitude": 73.8567
+        }
+    },
+    {
+        "source": "crowd2.mp4",
+        "coordinates": {
+            "latitude": 18.5504,
+            "longitude": 73.8767
+        }
+    }
+]
